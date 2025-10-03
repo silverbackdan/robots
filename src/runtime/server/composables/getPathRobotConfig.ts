@@ -49,6 +49,11 @@ export function getPathRobotConfig(e: H3Event, options?: { userAgent?: string, s
   ]
   for (const group of groups) {
     if (!group._indexable) {
+      // eslint-disable-next-line no-console
+      console.log('DEBUG USER AGENT..', userAgent)
+      // eslint-disable-next-line no-console
+      console.log('GROUP FOUND TO DISABLE INDEXING', group)
+
       return {
         indexable: false,
         rule: robotsDisabledValue,
